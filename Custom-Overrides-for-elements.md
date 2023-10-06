@@ -1,5 +1,5 @@
 ## English
-If you want to style elements depending on their RAW value, you can use the '**Override depending on value**' mode on the extended tab inside the element configuration bar.
+If you want to style elements depending on their RAW value, you can use the '**Override settings depending on value**' mode on the extended tab inside the element configuration bar.
 
 Hit the button, to open up the JSON dialog and enter dependencies as follows:
 ### Example with one dependency
@@ -46,7 +46,7 @@ You can also use '>=' and '=' as conditions, which allows you more flexibility.
 Do not use double '==' as they are needed for comparing "trueness" of a value and might not work properly.
 
 ## Deutsch
-Wenn Sie Elemente abhängig von ihrem RAW-Wert formatieren möchten, können Sie den Modus „**Abhängig vom Wert überschreiben**“ auf der erweiterten Registerkarte in der Elementkonfigurationsleiste verwenden.
+Wenn Sie Elemente abhängig von ihrem RAW-Wert formatieren möchten, können Sie den Modus "**Einstellungen je nach Wert überschreiben**" auf der erweiterten Registerkarte in der Elementkonfigurationsleiste verwenden.
 
 Klicken Sie auf die Schaltfläche, um den JSON-Dialog zu öffnen und Abhängigkeiten wie folgt einzugeben:
 ### Beispiel mit einer Abhängigkeit
