@@ -35,4 +35,5 @@ Example with 2 dependencies:
 ```
 
 Please note, that you can also use '>=' and '=' as conditions, which allows you more flexibility.
+
 Do not use double '==' as they are needed for comparing "trueness" of a value and might not work properly.
