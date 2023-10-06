@@ -1,3 +1,4 @@
+## English
 If you want to style elements depending on their RAW value, you can use the '**Override depending on value**' mode on the extended tab inside the element configuration bar.
 
 Hit the button, to open up the JSON dialog and enter dependencies as follows:
@@ -44,3 +45,5 @@ You can add more dependencies seperated with a comma. See next section.
 You can also use '>=' and '=' as conditions, which allows you more flexibility.
 
 Do not use double '==' as they are needed for comparing "trueness" of a value and might not work properly.
+
+## Deutsch
