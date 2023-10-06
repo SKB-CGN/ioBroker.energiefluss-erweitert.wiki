@@ -1,7 +1,7 @@
 If you want to style elements depending on their RAW value, you can use the '**Override depending on value**' mode on the extended tab inside the element configuration bar.
 
 Hit the button, to open up the JSON dialog and enter dependencies as follows:
-### Example with one dependency:
+### Example with one dependency
 
 ```json
 {
@@ -25,7 +25,7 @@ Complete CSS properties can be found here: https://www.w3schools.com/cssref/inde
 You can add more dependencies seperated with a comma. See next section.
 
 
-### Example with 2 dependencies:
+### Example with 2 dependencies
 ```json
 {
     ">1000": {
