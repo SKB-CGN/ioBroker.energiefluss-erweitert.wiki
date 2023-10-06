@@ -15,7 +15,9 @@ Hit the button, to open up the JSON dialog and enter dependencies as follows:
 
 This will format a text element with font-size 14px, fontFamily Comic and the fill color will be FF0000 (red).
 
-All possible CSS properties can be applied, but please note, that they are sometimes include a minus, which you need to remove.
+**Note:**
+
+All possible CSS properties can be applied to that list. Sometimes they include a minus, which you need to remove.
 Means: font-family becomes fontFamily, animation-direction becomes animationDirection and so on.
 
 Complete CSS properties can be found here: https://www.w3schools.com/cssref/index.php
