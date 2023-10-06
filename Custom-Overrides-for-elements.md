@@ -71,7 +71,7 @@ Vollständige CSS-Eigenschaften finden Sie hier: https://www.w3schools.com/cssre
 
 Sie können weitere Abhängigkeiten durch Komma getrennt hinzufügen. Siehe nächsten Abschnitt.
 
-### Example with 2 dependencies
+### Beispiel mit 2 Abhängigkeiten
 ```json
 {
     ">1000": {
