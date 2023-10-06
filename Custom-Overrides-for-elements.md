@@ -1,7 +1,7 @@
 If you want to style elements depending on their RAW value, you can use the '**Override depending on value**' mode on the extended tab inside the element configuration bar.
 
 Hit the button, to open up the JSON dialog and enter dependencies as follows:
-Example with one dependency:
+### Example with one dependency:
 
 ```json
 {
@@ -15,10 +15,15 @@ Example with one dependency:
 
 This will format a text element with font-size 14px, fontFamily Comic and the fill color will be FF0000 (red).
 
-You can add more dependencies seperated with a comma.
+All possible CSS properties can be applied, but please note, that they are sometimes include a minus, which you need to remove.
+Means: font-family becomes fontFamily, animation-direction becomes animationDirection and so on.
+
+Complete CSS properties can be found here: https://www.w3schools.com/cssref/index.php
+
+You can add more dependencies seperated with a comma. See next section.
 
 
-Example with 2 dependencies:
+### Example with 2 dependencies:
 ```json
 {
     ">1000": {
