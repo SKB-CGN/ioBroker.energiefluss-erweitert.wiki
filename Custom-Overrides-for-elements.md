@@ -25,7 +25,6 @@ Complete CSS properties can be found here: https://www.w3schools.com/cssref/inde
 
 You can add more dependencies seperated with a comma. See next section.
 
-
 ### Example with 2 dependencies
 ```json
 {
@@ -47,3 +46,47 @@ You can also use '>=' and '=' as conditions, which allows you more flexibility.
 Do not use double '==' as they are needed for comparing "trueness" of a value and might not work properly.
 
 ## Deutsch
+Wenn Sie Elemente abhängig von ihrem RAW-Wert formatieren möchten, können Sie den Modus „**Abhängig vom Wert überschreiben**“ auf der erweiterten Registerkarte in der Elementkonfigurationsleiste verwenden.
+
+Klicken Sie auf die Schaltfläche, um den JSON-Dialog zu öffnen und Abhängigkeiten wie folgt einzugeben:
+### Beispiel mit einer Abhängigkeit
+
+```json
+{
+    ">1000": {
+        "fontFamily": "Comic Sans MS",
+        "fontSize": 14,
+        "fill": "#FF0000"
+    }
+}
+```
+Dadurch wird ein Textelement mit der Schriftgröße 14 Pixel, der Schriftart Family Comic und der Füllfarbe FF0000 (rot) formatiert.
+
+**Notiz:**
+
+Alle möglichen CSS-Eigenschaften können auf diese Liste angewendet werden. Manchmal enthalten sie ein Minus, das Sie entfernen müssen.
+Bedeutet: font-family wird zu fontFamily, animation-direction wird zu animationDirection and so on. und so weiter.
+
+Vollständige CSS-Eigenschaften finden Sie hier: https://www.w3schools.com/cssref/index.php
+
+Sie können weitere Abhängigkeiten durch Komma getrennt hinzufügen. Siehe nächsten Abschnitt.
+
+### Example with 2 dependencies
+```json
+{
+    ">1000": {
+        "fontFamily": "Comic Sans MS",
+        "fontSize": 14,
+        "fill": "#FF0000"
+    },
+    "<1000": {
+        "fontFamily": "Times New Roman",
+        "fontSize": 16,
+        "fill": "#538ea3"
+    }
+}
+```
+
+Sie können auch „>=“ und „=“ als Bedingungen verwenden, was Ihnen mehr Flexibilität bietet.
+
+Verwenden Sie kein doppeltes „==“, da es für den Vergleich der „Wahrheit“ eines Werts erforderlich ist und möglicherweise nicht ordnungsgemäß funktioniert.
