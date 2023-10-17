@@ -45,7 +45,7 @@ You can also use '>=' and '=' as conditions, which allows you more flexibility.
 Do not use double '==' as they are needed for comparing "trueness" of a value and might not work properly.
 
 <u>Please note:</u>  
-The overrides will not return to the initial layout from itself. This means that if you have set a color by a value and it is exceeded or fallen below, you also have to set the opposite color for the respective exceedance or fall below.
+The overrides will not return to the initial layout from itself. This means that if you have set a property for a value and it is exceeded or fallen below, you also have to set the opposite property for the respective exceedance or fall below.
 
 ## Deutsch
 Wenn Sie Elemente abhängig von ihrem RAW-Wert formatieren möchten, können Sie den Modus "**Überschreiben Sie die Einstellungen je nach Wert**" auf der erweiterten Registerkarte in der Elementkonfigurationsleiste verwenden.
@@ -93,4 +93,4 @@ Sie können auch „>=“ und „=“ als Bedingungen verwenden, was Ihnen mehr 
 Verwenden Sie kein doppeltes „==“, da es für den Vergleich der „Wahrheit“ eines Werts erforderlich ist und möglicherweise nicht ordnungsgemäß funktioniert.
 
 <u>Bitte beachten Sie:</u>  
-Die Überschreibungen kehren nicht von selbst zum ursprünglichen Layout zurück. Das heißt, wenn Sie eine Farbe um einen Wert eingestellt haben und dieser über- oder unterschritten wird, müssen Sie bei der jeweiligen Über- oder Unterschreitung auch die Gegenfarbe einstellen.
+Die Überschreibungen kehren nicht von selbst zum ursprünglichen Layout zurück. Das heißt, wenn Sie eine Eigenschaft für einen Wert eingestellt haben und dieser über- oder unterschritten wird, müssen Sie auch die gegenteilige Eigenschaft für die jeweilige Über- oder Unterschreitung festlegen.
