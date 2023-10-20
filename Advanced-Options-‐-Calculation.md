@@ -23,19 +23,19 @@ Here you can choose, which values should be added to this value
 ## Deutsch
 Im Berechnungsfeld haben Sie einige Optionen, um den Wert zu ändern.
 
-**Berechnen Sie den Wert von W zu kW**:
+**Berechnen Sie den Wert von W zu kW**:  
 Dadurch wird der Rohwert von W zu kW berechnet
 
-**Wert in positiv umwandeln**:
+**Wert in positiv umwandeln**:  
 Dadurch wird der Wert positiv umgewandelt, wenn er negativ ist
 
-**Schwellenwert (Rohwert)**:
+**Schwellenwert (Rohwert)**:  
 Mit diesem Wert kann ein Schwellenwert für den Rohwert festgelegt werden, wenn der Wert nicht unterhalb des angegebenen Werts angezeigt werden soll. Z.B. Bei einem Schwellenwert von 100 wird der Wert nur angezeigt, wenn er größer als 100 ist. Alle Werte darunter bleiben 0.
 
-**Nachkommastellen**:
+**Nachkommastellen**:  
 Wählen Sie aus, wie viele Dezimalstellen nach dem Wert erscheinen sollen
 
-**Reduzieren Sie diesen Wert um**:
+**Reduzieren Sie diesen Wert um**:  
 Hier können Sie auswählen, welche Werte von diesem Wert abgezogen werden sollen
 
 **Fügen Sie dies zum Wert hinzu**:
