@@ -66,7 +66,7 @@ Dadurch wird ein Textelement mit der Schriftgröße 14 Pixel, der Schriftart Fam
 
 **Notiz:**  
 Alle möglichen CSS-Eigenschaften können auf diese Liste angewendet werden. Manchmal enthalten sie ein Minus, das Sie entfernen müssen.
-Bedeutet: font-family wird zu fontFamily, animation-direction wird zu animationDirection and so on. und so weiter.
+Bedeutet: font-family wird zu fontFamily, animation-direction wird zu animationDirection und so weiter.
 
 Vollständige CSS-Eigenschaften finden Sie hier: https://www.w3schools.com/cssref/index.php
 
