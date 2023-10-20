@@ -17,7 +17,7 @@ Choose, how many decimal places should appear after the value
 **Reduce this value by**:  
 Here you can choose, which values should be subtracted from this value
 
-**Add this to the value**:
+**Add this to the value**:  
 Here you can choose, which values should be added to this value
 
 ## Deutsch
