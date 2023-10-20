@@ -38,6 +38,6 @@ Wählen Sie aus, wie viele Dezimalstellen nach dem Wert erscheinen sollen
 **Reduzieren Sie diesen Wert um**:  
 Hier können Sie auswählen, welche Werte von diesem Wert abgezogen werden sollen
 
-**Fügen Sie dies zum Wert hinzu**:
+**Fügen Sie dies zum Wert hinzu**:  
 Hier können Sie auswählen, welche Werte zu diesem Wert addiert werden sollen
 
