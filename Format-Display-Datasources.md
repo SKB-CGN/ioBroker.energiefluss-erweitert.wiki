@@ -20,6 +20,9 @@ The text will be displayed in front of the datasource value.
 **Append text**:  
 The text will be displayed in after the datasource value.
 
+**Animate Value**:  
+If the value has changed, it will be animated with a small counting animation.
+
 ## Deutsch
 Eine Datenquelle kann auf unterschiedliche Weise angezeigt werden. Die folgende Liste gibt Ihnen einen Überblick darüber, was möglich ist
 
@@ -41,3 +44,6 @@ Der Text wird vor dem Datenquellenwert angezeigt.
 
 **Text anhängen**:
 Der Text wird nach dem Datenquellenwert angezeigt.
+
+**Animationswert**:
+Wenn sich der Wert geändert hat, wird er mit einer kleinen Zählanimation animiert.
