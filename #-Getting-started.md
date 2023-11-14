@@ -15,7 +15,7 @@ Please note, that all elements are only 'knowing theirself' - means, if the valu
 Der erste Schritt besteht darin, den Adapter zu installieren und eine Instanz davon zu erstellen. Anschließend können Sie im Admin-Bereich von ioBroker auf den Link klicken, um in die Ansicht von „energiefluss-erweitert“ zu gelangen.
 Hier können Sie über das Zahnrad in der unteren linken Ecke die Konfiguration eingeben.
 
-### Aufbau
+### Konfiguration
 Sie können so viele Elemente hinzufügen, wie Sie möchten. Als Empfehlung geben Sie zunächst alle erforderlichen Datenquellen im Tab „Datenquellen“ ein. Jede Datenquelle kann manuell eingegeben oder über den integrierten Objektbrowser ausgewählt werden. Für eine bessere Handhabung und Erinnerung an die Datenquelle fügen Sie einen Aliasnamen hinzu.
 
 Nun können Sie zurück zum Reiter „Übersicht“ gehen und weitere Elemente zur Grundkonfiguration hinzufügen oder die vorhandenen ändern.
