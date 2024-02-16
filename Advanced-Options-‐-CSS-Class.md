@@ -27,7 +27,7 @@ Create a new class inside the CSS Panel and assign the class to the CSS field de
 ### Example with icon change CSS properties
 Create a new class inside the CSS Panel and assign the class to the CSS field described before.
 ```css
-.element_other_icon {
+.element_other_icon path {
     /* 
     Icons from https://icon-sets.iconify.design/
     Find the icon, click on it, click on SVG a little further down, copy the text from "d" there and paste it in the example
@@ -65,7 +65,7 @@ Erstellen Sie im CSS-Panel eine neue Klasse und weisen Sie die Klasse dem zuvor 
 ### Beispiel mit CSS-Eigenschaften zum Ändern von Symbolen
 Erstellen Sie im CSS-Panel eine neue Klasse und weisen Sie die Klasse dem zuvor beschriebenen CSS-Feld zu.
 ```css
-.element_other_icon {
+.element_other_icon path {
      /*
      Symbole von https://icon-sets.iconify.design/
      Suchen Sie das Symbol, klicken Sie darauf, klicken Sie etwas weiter unten auf SVG, kopieren Sie den Text von „d“ dort und fügen Sie ihn in das Beispiel ein
