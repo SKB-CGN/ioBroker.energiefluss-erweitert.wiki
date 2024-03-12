@@ -78,6 +78,27 @@ It is also possible, to use special overwrites for elements. They even can conta
 Here, the unit is changed to 'kW' and the value is calculated as a float, with 2 decimal places, if the raw-value exceeds or is 1000.
 If the value is below 1000, all things are set to the default key, which means a unit with 'W' and the value itself with no decimal places.
 
+##### With colors and borders
+```json
+{
+    ">0": {
+        "borderfillcolor": "#FF0000",
+        "bordercolor": "rgb(255,206,74)",
+        "fillcolor": "#FF0000"
+    },
+    ">500": {
+        "borderfillcolor": "rgb(255,206,74)",
+        "bordercolor": "#000000",
+        "fillcolor": "rgb(255,206,74)"
+    },
+    ">1000": {
+        "borderfillcolor": "#A1D343",
+        "bordercolor": "rgb(255,206,74)",
+        "fillcolor": "#A1D343"
+    }
+}
+```
+
 ## Deutsch
 Wenn Sie Elemente abhängig von ihrem RAW-Wert formatieren möchten, können Sie den Modus "**Überschreiben Sie die Einstellungen je nach Wert**" auf der erweiterten Registerkarte in der Elementkonfigurationsleiste verwenden.
 
