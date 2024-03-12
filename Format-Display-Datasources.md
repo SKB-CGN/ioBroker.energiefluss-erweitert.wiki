@@ -31,14 +31,9 @@ Der Wert der Datenquelle kann als Wert, Text, eigener Text und Status angezeigt 
 - Eigener Text: Die Datenquelle selbst wird ignoriert, kann aber zum Stil (Farbe, Schriftart, ...) des Elements je nach Wert verwendet werden. In das Textfeld innerhalb der „Text“-Box kann ein eigener Text eingegeben werden.
 - Status (ein/aus): Diese Option wird verwendet, um Ein/Aus für boolesche Werte anzuzeigen
 
-**Einheit**:
-Die Einheit ist ein Freiformtext und Sie können die Einheit selbst eingeben.
-
-**Text voranstellen**:
-Der Text wird vor dem Datenquellenwert angezeigt.
-
-**Text anhängen**:
-Der Text wird nach dem Datenquellenwert angezeigt.
-
-**Animationswert**:
-Wenn sich der Wert geändert hat, wird er mit einer kleinen Zählanimation animiert.
+| Feld | Erklärung
+| ------------- | -------------
+| Einheit | Die Einheit ist ein Freiformtext und Sie können die Einheit selbst eingeben.
+| Text voranstellen | Der Text wird vor dem Datenquellenwert angezeigt.
+| Text anhängen | Der Text wird nach dem Datenquellenwert angezeigt.
+| Animationswert | Wenn sich der Wert geändert hat, wird er mit einer kleinen Zählanimation animiert.
