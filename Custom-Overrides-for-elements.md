@@ -62,7 +62,21 @@ It is also possible, to use special overwrites for elements. They even can conta
 | fillcolor | Fill color of the circle or rectangle itself | no
 
 #### Examples for special overwrites
-
+##### With javascript code
+```json
+{
+    ">=1000": {
+        "unit": "kW",
+        "value": "val => parseFloat(val/1000).toFixed(2)"
+    },
+    "default": {
+        "unit": "W",
+        "value": "val => val.toFixed(0)"
+    }
+}
+```
+Here, the unit is changed to 'kW' and the value is calculated as a float, with 2 decimal places, if the raw-value exceeds or is 1000.
+If the value is below 1000, all things are set to the default key, which means a unit with 'W' and the value itself with no decimal places.
 
 ## Deutsch
 Wenn Sie Elemente abhängig von ihrem RAW-Wert formatieren möchten, können Sie den Modus "**Überschreiben Sie die Einstellungen je nach Wert**" auf der erweiterten Registerkarte in der Elementkonfigurationsleiste verwenden.
