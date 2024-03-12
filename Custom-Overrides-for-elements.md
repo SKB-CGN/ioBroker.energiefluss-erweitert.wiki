@@ -148,8 +148,8 @@ Verwenden Sie kein doppeltes „==“, da es für den Vergleich der „Wahrheit�
 <u>Bitte beachten Sie:</u>  
 Die Überschreibungen kehren nicht von selbst zum ursprünglichen Layout zurück. Das heißt, wenn Sie eine Eigenschaft für einen Wert eingestellt haben und dieser über- oder unterschritten wird, müssen Sie auch die gegenteilige Eigenschaft für die jeweilige Über- oder Unterschreitung festlegen.
 
-### Special Overwrites 
-It is also possible, to use special overwrites for elements. They even can contain javascript calculations, to change the value itself (including decimal places), the unit or the border of circles and rectangles. 
+### Spezielle Ueberschreibungen  
+Es ist auch möglich, spezielle Überschreibungen für Elemente zu verwenden. Sie können sogar Javascript-Berechnungen enthalten, um den Wert selbst (einschließlich Dezimalstellen), die Einheit oder den Rand von Kreisen und Rechtecken zu ändern. 
 
 | Overwrite-Key | Explanation | Allows Javascript
 | ------------- | ------------- | -------------
@@ -163,7 +163,7 @@ It is also possible, to use special overwrites for elements. They even can conta
 | fillcolor | Fill color of the circle or rectangle itself | no
 
 #### Examples for special overwrites
-##### With javascript code
+##### Mit Javascript code
 ```json
 {
     ">=1000": {
