@@ -50,10 +50,11 @@ The overrides will not return to the initial layout from itself. This means that
 ### Special Overwrites 
 It is also possible, to use special overwrites for elements. They even can contain javascript calculations, to change the value itself (including decimal places), the unit or the border of circles and rectangles. 
 
-| Overwrite-Key | Explanation |
-| ------------- | ------------- |
-| `value` | Changes the value itself (allowes javascript code)
-| `action` | `5` |
+| Overwrite-Key | Explanation | Allows Javascript
+| ------------- | ------------- | -------------
+| value | Changes the value | yes
+| unit | Changes the unit | yes
+| append | Appends different text to the value | no
 
 ## Deutsch
 Wenn Sie Elemente abhängig von ihrem RAW-Wert formatieren möchten, können Sie den Modus "**Überschreiben Sie die Einstellungen je nach Wert**" auf der erweiterten Registerkarte in der Elementkonfigurationsleiste verwenden.
