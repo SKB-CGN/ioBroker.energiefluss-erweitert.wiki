@@ -11,17 +11,12 @@ The value of the datasource can be displayed as value, text, own text and state.
 - own text: The datasource itself is ignored, but can be used to style (color, font, ...) the element depending on the value. Own text can be entered in the textfield inside the "Text"-Box.
 - state (on/off): This option is used, to display on/off for boolean values
 
-**Unit**:  
-Unit is is a freeform text and you can enter the unit by your own.
-
-**Prepend text**:  
-The text will be displayed in front of the datasource value.
-
-**Append text**:  
-The text will be displayed in after the datasource value.
-
-**Animate Value**:  
-If the value has changed, it will be animated with a small counting animation.
+| Field | Explanation 
+| ------------- | -------------
+| Unit | Unit is is a freeform text and you can enter the unit by your own.
+| Prepend text | The text will be displayed in front of the datasource value.
+| Append text | The text will be displayed in after the datasource value.
+| Animate Value | If the value has changed, it will be animated with a small counting animation.
 
 ## Deutsch
 Eine Datenquelle kann auf unterschiedliche Weise angezeigt werden. Die folgende Liste gibt Ihnen einen Überblick darüber, was möglich ist
