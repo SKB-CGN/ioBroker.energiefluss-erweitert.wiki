@@ -98,6 +98,7 @@ If the value is below 1000, all things are set to the default key, which means a
     }
 }
 ```
+In this case, the border of the circle or rectangle is styled in 3 ways. Over 0, over 500 and over 1000. With this, you get a nice colored border depending on the value. Useful for production circles or rectangles to visually show, that the production is low (red), average (yellow) or good (green).
 
 ## Deutsch
 Wenn Sie Elemente abhängig von ihrem RAW-Wert formatieren möchten, können Sie den Modus "**Überschreiben Sie die Einstellungen je nach Wert**" auf der erweiterten Registerkarte in der Elementkonfigurationsleiste verwenden.
@@ -146,3 +147,56 @@ Verwenden Sie kein doppeltes „==“, da es für den Vergleich der „Wahrheit�
 
 <u>Bitte beachten Sie:</u>  
 Die Überschreibungen kehren nicht von selbst zum ursprünglichen Layout zurück. Das heißt, wenn Sie eine Eigenschaft für einen Wert eingestellt haben und dieser über- oder unterschritten wird, müssen Sie auch die gegenteilige Eigenschaft für die jeweilige Über- oder Unterschreitung festlegen.
+
+### Special Overwrites 
+It is also possible, to use special overwrites for elements. They even can contain javascript calculations, to change the value itself (including decimal places), the unit or the border of circles and rectangles. 
+
+| Overwrite-Key | Explanation | Allows Javascript
+| ------------- | ------------- | -------------
+| value | Changes the value | yes
+| unit | Changes the unit | yes
+| default | Default values, if no condition is fulfilled | yes
+| append | Appends different text to the value | no
+| prepend | Prepends different text to the value | no
+| borderfillcolor | Border color of the circle or rectangle depending on the value | no
+| bordercolor | Base border color of the circle or rectangle | no
+| fillcolor | Fill color of the circle or rectangle itself | no
+
+#### Examples for special overwrites
+##### With javascript code
+```json
+{
+    ">=1000": {
+        "unit": "kW",
+        "value": "val => parseFloat(val/1000).toFixed(2)"
+    },
+    "default": {
+        "unit": "W",
+        "value": "val => val.toFixed(0)"
+    }
+}
+```
+Here, the unit is changed to 'kW' and the value is calculated as a float, with 2 decimal places, if the raw-value exceeds or is 1000.
+If the value is below 1000, all things are set to the default key, which means a unit with 'W' and the value itself with no decimal places.
+
+##### With colors and borders
+```json
+{
+    ">0": {
+        "borderfillcolor": "#FF0000",
+        "bordercolor": "rgb(255,206,74)",
+        "fillcolor": "#FF0000"
+    },
+    ">500": {
+        "borderfillcolor": "rgb(255,206,74)",
+        "bordercolor": "#000000",
+        "fillcolor": "rgb(255,206,74)"
+    },
+    ">1000": {
+        "borderfillcolor": "#A1D343",
+        "bordercolor": "rgb(255,206,74)",
+        "fillcolor": "#A1D343"
+    }
+}
+```
+In this case, the border of the circle or rectangle is styled in 3 ways. Over 0, over 500 and over 1000. With this, you get a nice colored border depending on the value. Useful for production circles or rectangles to visually show, that the production is low (red), average (yellow) or good (green).
