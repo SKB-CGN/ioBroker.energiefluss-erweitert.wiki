@@ -148,21 +148,21 @@ Verwenden Sie kein doppeltes „==“, da es für den Vergleich der „Wahrheit�
 <u>Bitte beachten Sie:</u>  
 Die Überschreibungen kehren nicht von selbst zum ursprünglichen Layout zurück. Das heißt, wenn Sie eine Eigenschaft für einen Wert eingestellt haben und dieser über- oder unterschritten wird, müssen Sie auch die gegenteilige Eigenschaft für die jeweilige Über- oder Unterschreitung festlegen.
 
-### Spezielle Ueberschreibungen  
+### Spezielle Überschreibungen  
 Es ist auch möglich, spezielle Überschreibungen für Elemente zu verwenden. Sie können sogar Javascript-Berechnungen enthalten, um den Wert selbst (einschließlich Dezimalstellen), die Einheit oder den Rand von Kreisen und Rechtecken zu ändern. 
 
-| Overwrite-Key | Explanation | Allows Javascript
+| Überschreibschlüssel | Erklärung | Ermöglicht Javascript
 | ------------- | ------------- | -------------
-| value | Changes the value | yes
-| unit | Changes the unit | yes
-| default | Default values, if no condition is fulfilled | yes
-| append | Appends different text to the value | no
-| prepend | Prepends different text to the value | no
-| borderfillcolor | Border color of the circle or rectangle depending on the value | no
-| bordercolor | Base border color of the circle or rectangle | no
-| fillcolor | Fill color of the circle or rectangle itself | no
+| value | Ändert den Wert | Ja
+| unit | Ändert die Einheit | Ja
+| default | Standardwerte, wenn keine Bedingung erfüllt ist | Ja
+| append | Hängt anderen Text an den Wert an | Nein
+| prepend | Stellt dem Wert einen anderen Text voran | Nein
+| borderfillcolor | Randfarbe des Kreises oder Rechtecks abhängig vom Wert | Nein
+| bordercolor | Grundrahmenfarbe des Kreises oder Rechtecks | Nein
+| fillcolor | Füllfarbe des Kreises oder Rechtecks selbst | Nein
 
-#### Examples for special overwrites
+#### Beispiele für spezielle Überschreibungen
 ##### Mit Javascript code
 ```json
 {
@@ -176,10 +176,10 @@ Es ist auch möglich, spezielle Überschreibungen für Elemente zu verwenden. Si
     }
 }
 ```
-Here, the unit is changed to 'kW' and the value is calculated as a float, with 2 decimal places, if the raw-value exceeds or is 1000.
-If the value is below 1000, all things are set to the default key, which means a unit with 'W' and the value itself with no decimal places.
+Hier wird die Einheit auf „kW“ geändert und der Wert als Gleitkommazahl mit 2 Dezimalstellen berechnet, wenn der Rohwert 1000 überschreitet oder beträgt.
+Liegt der Wert unter 1000, werden alle Dinge auf den Standardschlüssel gesetzt, also eine Einheit mit „W“ und dem Wert selbst ohne Dezimalstellen.
 
-##### With colors and borders
+##### Mit Farben und Rändern
 ```json
 {
     ">0": {
@@ -199,4 +199,4 @@ If the value is below 1000, all things are set to the default key, which means a
     }
 }
 ```
-In this case, the border of the circle or rectangle is styled in 3 ways. Over 0, over 500 and over 1000. With this, you get a nice colored border depending on the value. Useful for production circles or rectangles to visually show, that the production is low (red), average (yellow) or good (green).
+In diesem Fall wird der Rand des Kreises oder Rechtecks auf drei Arten gestaltet. Über 0, über 500 und über 1000. Damit erhält man je nach Wert einen schönen farbigen Rand. Nützlich für Produktionskreise oder Rechtecke, um visuell anzuzeigen, dass die Produktion niedrig (rot), durchschnittlich (gelb) oder gut (grün) ist.
