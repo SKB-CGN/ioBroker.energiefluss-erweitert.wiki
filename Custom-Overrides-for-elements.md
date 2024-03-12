@@ -47,6 +47,9 @@ Do not use double '==' as they are needed for comparing "trueness" of a value an
 <u>Please note:</u>  
 The overrides will not return to the initial layout from itself. This means that if you have set a property for a value and it is exceeded or fallen below, you also have to set the opposite property for the respective exceedance or fall below.
 
+### Special Overwrites 
+It is also
+
 ## Deutsch
 Wenn Sie Elemente abhängig von ihrem RAW-Wert formatieren möchten, können Sie den Modus "**Überschreiben Sie die Einstellungen je nach Wert**" auf der erweiterten Registerkarte in der Elementkonfigurationsleiste verwenden.
 
