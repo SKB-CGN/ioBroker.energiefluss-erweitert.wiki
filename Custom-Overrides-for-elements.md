@@ -220,9 +220,9 @@ In diesem Fall wird der Rand des Kreises oder Rechtecks auf drei Arten gestaltet
     "Winter": {
         "fill": "red"
     },
-    "Summer": {
+    "Sommer": {
         "fill": "rgb(161,211,67)"
     }
 }
 ```
-Hier wird der Override direkt ausgewählt, wenn der Wert genau übereinstimmt.
+Hier wird die Überschreibung direkt ausgewählt, wenn der Wert genau übereinstimmt.
