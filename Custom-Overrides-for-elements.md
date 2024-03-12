@@ -48,7 +48,12 @@ Do not use double '==' as they are needed for comparing "trueness" of a value an
 The overrides will not return to the initial layout from itself. This means that if you have set a property for a value and it is exceeded or fallen below, you also have to set the opposite property for the respective exceedance or fall below.
 
 ### Special Overwrites 
-It is also
+It is also possible, to use special overwrites for elements. They even can contain javascript calculations, to change the value itself (including decimal places), the unit or the border of circles and rectangles. 
+
+| Overwrite-Key | Explanation |
+| ------------- | ------------- |
+| `value` | Changes the value itself (allowes javascript code)
+| `action` | `5` |
 
 ## Deutsch
 Wenn Sie Elemente abhängig von ihrem RAW-Wert formatieren möchten, können Sie den Modus "**Überschreiben Sie die Einstellungen je nach Wert**" auf der erweiterten Registerkarte in der Elementkonfigurationsleiste verwenden.
