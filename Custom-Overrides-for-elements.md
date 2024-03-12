@@ -100,6 +100,19 @@ If the value is below 1000, all things are set to the default key, which means a
 ```
 In this case, the border of the circle or rectangle is styled in 3 ways. Over 0, over 500 and over 1000. With this, you get a nice colored border depending on the value. Useful for production circles or rectangles to visually show, that the production is low (red), average (yellow) or good (green).
 
+##### With direct access
+```json
+{
+    "Winter": {
+        "fill": "red"
+    },
+    "Summer": {
+        "fill": "rgb(161,211,67)"
+    }
+}
+```
+Here, the override is directly picked, if the value has an exact match.
+
 ## Deutsch
 Wenn Sie Elemente abhängig von ihrem RAW-Wert formatieren möchten, können Sie den Modus "**Überschreiben Sie die Einstellungen je nach Wert**" auf der erweiterten Registerkarte in der Elementkonfigurationsleiste verwenden.
 
@@ -200,3 +213,16 @@ Liegt der Wert unter 1000, werden alle Dinge auf den Standardschlüssel gesetzt,
 }
 ```
 In diesem Fall wird der Rand des Kreises oder Rechtecks auf drei Arten gestaltet. Über 0, über 500 und über 1000. Damit erhält man je nach Wert einen schönen farbigen Rand. Nützlich für Produktionskreise oder Rechtecke, um visuell anzuzeigen, dass die Produktion niedrig (rot), durchschnittlich (gelb) oder gut (grün) ist.
+
+##### Mit direktem Zugang
+```json
+{
+    "Winter": {
+        "fill": "red"
+    },
+    "Summer": {
+        "fill": "rgb(161,211,67)"
+    }
+}
+```
+Hier wird der Override direkt ausgewählt, wenn der Wert genau übereinstimmt.
