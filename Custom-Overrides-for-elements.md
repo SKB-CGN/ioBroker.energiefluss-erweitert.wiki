@@ -60,6 +60,7 @@ It is also possible, to use special overwrites for elements. They even can conta
 | borderfillcolor | Border color of the circle or rectangle depending on the value | no
 | bordercolor | Base border color of the circle or rectangle | no
 | fillcolor | Fill color of the circle or rectangle itself | no
+| img_url | Change the URL of a picture | no
 
 #### Examples for special overwrites
 ##### With javascript code
@@ -174,6 +175,7 @@ Es ist auch möglich, spezielle Überschreibungen für Elemente zu verwenden. Si
 | borderfillcolor | Randfarbe des Kreises oder Rechtecks abhängig vom Wert | Nein
 | bordercolor | Grundrahmenfarbe des Kreises oder Rechtecks | Nein
 | fillcolor | Füllfarbe des Kreises oder Rechtecks selbst | Nein
+| img_url | Adresse des Bildes ändern | no
 
 #### Beispiele für spezielle Überschreibungen
 ##### Mit Javascript code
