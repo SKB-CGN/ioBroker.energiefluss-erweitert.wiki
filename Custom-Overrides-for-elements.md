@@ -47,6 +47,22 @@ Do not use double '==' as they are needed for comparing "trueness" of a value an
 <u>Please note:</u>  
 The overrides will not return to the initial layout from itself. This means that if you have set a property for a value and it is exceeded or fallen below, you also have to set the opposite property for the respective exceedance or fall below.
 
+### Example for Animation lines 
+If you want to change the colors or shadows of the animation lines, you can use the code below as an example and change the properties for color and filter to your own design or layout. 
+
+Code for the animation override: 
+```json
+
+{
+    ">60": {
+        "stroke": "rgba(255, 115, 131,1)",
+        "filter": "drop-shadow(rgba(255, 115, 131, 0.8) 0px 3px 3px)"
+    }
+}
+```
+With the above example you add a light red color (stroke) and a shadow (filter) to the dots if the value is greater than 60. 
+To modify the line, you can use the same settings inside the override for the line. 
+
 ### Special Overwrites 
 It is also possible, to use special overwrites for elements. They even can contain javascript calculations, to change the value itself (including decimal places), the unit or the border of circles and rectangles. 
 
@@ -161,6 +177,22 @@ Verwenden Sie kein doppeltes „==“, da es für den Vergleich der „Wahrheit�
 
 <u>Bitte beachten Sie:</u>  
 Die Überschreibungen kehren nicht von selbst zum ursprünglichen Layout zurück. Das heißt, wenn Sie eine Eigenschaft für einen Wert eingestellt haben und dieser über- oder unterschritten wird, müssen Sie auch die gegenteilige Eigenschaft für die jeweilige Über- oder Unterschreitung festlegen.
+
+### Beispiel für Animationslinien 
+Wenn Sie die Farben oder Schatten der Animationslinien ändern möchten, können Sie den folgenden Code als Beispiel verwenden und die Eigenschaften für Farbe und Filter an Ihr eigenes Design oder Layout anpassen. 
+
+Code für die Animationsüberschreibung: 
+```json
+
+{
+    ">60": {
+        "stroke": "rgba(255, 115, 131,1)",
+        "filter": "drop-shadow(rgba(255, 115, 131, 0.8) 0px 3px 3px)"
+    }
+}
+```
+Im obigen Beispiel fügen Sie den Punkten eine hellrote Farbe (stroke) und einen Schatten (filter) hinzu, wenn der Wert größer als 60 ist.
+Um die Linie zu ändern, können Sie dieselben Einstellungen innerhalb der Überschreibung für die Linie verwenden.
 
 ### Spezielle Überschreibungen  
 Es ist auch möglich, spezielle Überschreibungen für Elemente zu verwenden. Sie können sogar Javascript-Berechnungen enthalten, um den Wert selbst (einschließlich Dezimalstellen), die Einheit oder den Rand von Kreisen und Rechtecken zu ändern. 
