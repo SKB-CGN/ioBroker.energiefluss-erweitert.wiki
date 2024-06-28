@@ -17,7 +17,7 @@ Hit the button, to open up the JSON dialog and enter dependencies as follows:
 This will format a text element with font-size 14px, fontFamily Comic and the fill color will be FF0000 (red).
 
 **Note:**  
-All possible CSS properties can be applied to that list. Sometimes they include a minus, which you need to remove.
+All available CSS properties can be applied to the overrides. Sometimes they include a minus, which you need to remove.
 Means: ```font-family``` becomes ```fontFamily```, ```animation-direction``` becomes ```animationDirection``` and so on.
 
 Complete CSS properties can be found here: https://www.w3schools.com/cssref/index.php
@@ -157,7 +157,7 @@ Klicken Sie auf die Schaltfläche, um den JSON-Dialog zu öffnen und Abhängigke
 Dadurch wird ein Textelement mit der Schriftgröße 14 Pixel, der Schriftart Family Comic und der Füllfarbe FF0000 (rot) formatiert.
 
 **Notiz:**  
-Alle möglichen CSS-Eigenschaften können auf diese Liste angewendet werden. Manchmal enthalten sie ein Minus, das Sie entfernen müssen.
+Alle verfügbaren CSS-Eigenschaften können auf diese Überschreibungen angewendet werden. Manchmal enthalten sie ein Minus, welches Sie entfernen müssen.
 Bedeutet: ```font-family``` wird zu ```fontFamily```, ```animation-direction``` wird zu ```animationDirection``` und so weiter.
 
 Vollständige CSS-Eigenschaften finden Sie hier: https://www.w3schools.com/cssref/index.php
