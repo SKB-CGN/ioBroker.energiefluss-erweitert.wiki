@@ -18,7 +18,7 @@ This will format a text element with font-size 14px, fontFamily Comic and the fi
 
 **Note:**  
 All possible CSS properties can be applied to that list. Sometimes they include a minus, which you need to remove.
-Means: font-family becomes fontFamily, animation-direction becomes animationDirection and so on.
+Means: ```font-family``` becomes ```fontFamily```, ```animation-direction``` becomes ```animationDirection``` and so on.
 
 Complete CSS properties can be found here: https://www.w3schools.com/cssref/index.php
 
@@ -158,7 +158,7 @@ Dadurch wird ein Textelement mit der Schriftgröße 14 Pixel, der Schriftart Fam
 
 **Notiz:**  
 Alle möglichen CSS-Eigenschaften können auf diese Liste angewendet werden. Manchmal enthalten sie ein Minus, das Sie entfernen müssen.
-Bedeutet: font-family wird zu fontFamily, animation-direction wird zu animationDirection und so weiter.
+Bedeutet: ```font-family``` wird zu ```fontFamily```, ```animation-direction``` wird zu ```animationDirection``` und so weiter.
 
 Vollständige CSS-Eigenschaften finden Sie hier: https://www.w3schools.com/cssref/index.php
 
