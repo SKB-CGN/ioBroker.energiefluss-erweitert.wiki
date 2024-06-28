@@ -75,6 +75,7 @@ It is also possible, to use special overwrites for elements. They even can conta
 | bordercolor | Base border color of the circle or rectangle | no
 | fillcolor | Fill color of the circle or rectangle itself | no
 | img_url | Change the URL of a picture | no
+| icon | Change the icon (e.g.: mdi:transmission-tower-export?flip=horizontal&rotate=270deg)  | no
 
 #### Examples for special overwrites
 ##### With javascript code
@@ -127,6 +128,16 @@ In this case, the border of the circle or rectangle is styled in 3 ways. Over 0,
 }
 ```
 Here, the override is directly picked, if the value has an exact match.
+
+##### For icons
+```json
+{
+    ">0": {
+        "icon": "mdi:transmission-tower-export?flip=horizontal&rotate=90deg"
+    }
+}
+```
+The first part is the icon itself followed by a ?, if you want to add the parameters ```flip``` (accepts ```horizontal, vertical or horizontal,vertical```) or ```rotate``` (accepts ```0deg, 90deg, 180deg or 270deg```). 
 
 ## Deutsch
 Wenn Sie Elemente abhängig von ihrem RAW-Wert formatieren möchten, können Sie den Modus "**Überschreiben Sie die Einstellungen je nach Wert**" auf der erweiterten Registerkarte in der Elementkonfigurationsleiste verwenden.
@@ -204,6 +215,7 @@ Es ist auch möglich, spezielle Überschreibungen für Elemente zu verwenden. Si
 | bordercolor | Grundrahmenfarbe des Kreises oder Rechtecks | Nein
 | fillcolor | Füllfarbe des Kreises oder Rechtecks selbst | Nein
 | img_url | Adresse des Bildes ändern | no
+| icon | Ändern des Icons (z.B.: mdi:transmission-tower-export?flip=horizontal&rotate=270deg)  | no
 
 #### Beispiele für spezielle Überschreibungen
 ##### Mit Javascript code
