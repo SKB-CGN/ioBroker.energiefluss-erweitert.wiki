@@ -137,7 +137,7 @@ Here, the override is directly picked, if the value has an exact match.
     }
 }
 ```
-The first part is the icon itself followed by a ?, if you want to add the parameters ```flip``` (accepts ```horizontal, vertical or horizontal,vertical```) or ```rotate``` (accepts ```0deg, 90deg, 180deg or 270deg```). 
+The first part is the icon itself followed by a ?, if you want to use the parameters ```flip``` (accepts ```horizontal, vertical or horizontal,vertical```) or ```rotate``` (accepts ```0deg, 90deg, 180deg or 270deg```). 
 
 ## Deutsch
 Wenn Sie Elemente abhängig von ihrem RAW-Wert formatieren möchten, können Sie den Modus "**Überschreiben Sie die Einstellungen je nach Wert**" auf der erweiterten Registerkarte in der Elementkonfigurationsleiste verwenden.
@@ -268,3 +268,13 @@ In diesem Fall wird der Rand des Kreises oder Rechtecks auf drei Arten gestaltet
 }
 ```
 Hier wird die Überschreibung direkt ausgewählt, wenn der Wert genau übereinstimmt.
+
+##### Für Icons
+```json
+{
+    ">0": {
+        "icon": "mdi:transmission-tower-export?flip=horizontal&rotate=90deg"
+    }
+}
+```
+Der erste Teil ist das Symbol selbst, gefolgt von einem ?, wenn Sie die Parameter ```flip``` (akzeptiert: ```horizontal, vertical or horizontal,vertical```) or ```rotate``` (akzeptiert: ```0deg, 90deg, 180deg or 270deg```) verwenden möchten. 
