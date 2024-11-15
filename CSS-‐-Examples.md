@@ -1,5 +1,5 @@
 ### Add a filter to the dots
-Create a class 'dot_outline' and apply it to the animation as class
+Create a class '**dot_outline**' and apply it to the animation as class
 ```css
 .dot_outline {
     /* Filter with the blue shadow */
@@ -12,7 +12,7 @@ which results in:
 If you want the shadow to blink, just use the animation example below.
 
 ### Blinking Icon/Text
-Create a class 'blink_icon' and an animation class 'pulse-ani-blink' and apply it to the text or icon
+Create a class '**blink_icon**' and an animation class '**pulse-ani-blink**' and apply it to the text or icon
 ```css
 .blink_icon {
     /* Color of the Icon - use stroke, if you want to change the color of text */
