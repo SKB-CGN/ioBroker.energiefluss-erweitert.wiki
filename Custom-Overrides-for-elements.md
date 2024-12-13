@@ -16,7 +16,7 @@ Hit the button, to open up the JSON dialog and enter dependencies as follows:
 
 This will format a text element with font-size 14px, fontFamily Comic and the fill color will be FF0000 (red).
 
-**Note:**  
+<u>Please note:</u>  
 All available CSS properties can be applied to the overrides. Sometimes they include a minus, which you need to remove.
 Means: ```font-family``` becomes ```fontFamily```, ```animation-direction``` becomes ```animationDirection``` and so on.
 
@@ -104,8 +104,19 @@ If the value is below 1000, all things are set to the default key, which means a
 ```
 If the associated datapoint of the element changes, the additional value of the provided datapoint will be fetched and can be used for further calculation. In this case, we convert it to a number and use the addition function to add the value to it.  
 The datapoint needs to be provided in curly braces ```{state}```, to be recognized.  
-E.g.: With this option, you can calculate a value, if you only have a percentage datapoint without a static value and want to subtract this from your consumption.  
-<ins> Please note: </ins> The additional provided datapoint will only be fetched, once the associated datapoint of the element changes!
+
+E.g.: With this option, you can calculate a value, if you only have a percentage datapoint and want to subtract this from your consumption.  
+
+```json
+{
+    "default": {
+        "value": "val => { const percentInWatt=Number(3000*{0_userdata.0.Energiefluss_Test.percentState})/100; return val - percentInWatt; }"
+    }
+}
+```
+
+<u>Please note:</u>  
+The additional provided datapoint will only be fetched, once the associated datapoint of the element changes!
 
 ##### With colors and borders
 ```json
