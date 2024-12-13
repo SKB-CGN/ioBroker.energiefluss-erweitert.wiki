@@ -94,6 +94,19 @@ It is also possible, to use special overwrites for elements. They even can conta
 Here, the unit is changed to 'kW' and the value is calculated as a float, with 2 decimal places, if the raw-value exceeds or is 1000.
 If the value is below 1000, all things are set to the default key, which means a unit with 'W' and the value itself with no decimal places.
 
+##### With additional states
+```json
+{
+    "default": {
+        "value": "val => Number({0_userdata.0.Energiefluss_Test.verbrauch_1}) + val;"
+    }
+}
+```
+If the associated datapoint of the element changes, the additional value of the provided datapoint will be fetched and can be used for further calculation. In this case, we convert it to a number and use the addition function to add the value to it.  
+The datapoint needs to be provided in curly braces ```{state}```, to be recognized.  
+E.g.: With this option, you can calculate a value, if you only have a percentage datapoint without a static value and want to subtract this from your consumption.  
+<ins> Please note: </ins> The additional provided datapoint will only be fetched, once the associated datapoint of the element changes!
+
 ##### With colors and borders
 ```json
 {
