@@ -180,7 +180,7 @@ Klicken Sie auf die Schaltfläche, um den JSON-Dialog zu öffnen und Abhängigke
 ```
 Dadurch wird ein Textelement mit der Schriftgröße 14 Pixel, der Schriftart Family Comic und der Füllfarbe FF0000 (rot) formatiert.
 
-**Notiz:**  
+<u>Bitte beachten Sie:</u>  
 Alle verfügbaren CSS-Eigenschaften können auf diese Überschreibungen angewendet werden. Manchmal enthalten sie ein Minus, welches Sie entfernen müssen.
 Bedeutet: ```font-family``` wird zu ```fontFamily```, ```animation-direction``` wird zu ```animationDirection``` und so weiter.
 
@@ -238,8 +238,8 @@ Es ist auch möglich, spezielle Überschreibungen für Elemente zu verwenden. Si
 | borderfillcolor | Randfarbe des Kreises oder Rechtecks abhängig vom Wert | Nein
 | bordercolor | Grundrahmenfarbe des Kreises oder Rechtecks | Nein
 | fillcolor | Füllfarbe des Kreises oder Rechtecks selbst | Nein
-| img_url | Adresse des Bildes ändern | no
-| icon | Ändern des Icons (z.B.: mdi:transmission-tower-export?flip=horizontal&rotate=270deg)  | no
+| img_url | Adresse des Bildes ändern | Nein
+| icon | Ändern des Icons (z.B.: mdi:transmission-tower-export?flip=horizontal&rotate=270deg)  | Nein
 
 #### Beispiele für spezielle Überschreibungen
 ##### Mit Javascript code
@@ -257,6 +257,29 @@ Es ist auch möglich, spezielle Überschreibungen für Elemente zu verwenden. Si
 ```
 Hier wird die Einheit auf „kW“ geändert und der Wert als Gleitkommazahl mit 2 Dezimalstellen berechnet, wenn der Rohwert 1000 überschreitet oder beträgt.
 Liegt der Wert unter 1000, werden alle Dinge auf den Standardschlüssel gesetzt, also eine Einheit mit „W“ und dem Wert selbst ohne Dezimalstellen.
+
+##### Mit zusätzlichen Datenpunkten
+```json
+{
+    "default": {
+        "value": "val => Number({0_userdata.0.Energiefluss_Test.verbrauch_1}) + val;"
+    }
+}
+```
+
+Ändert sich der zugehörige Datenpunkt des Elements, wird der zusätzliche Wert des bereitgestellten Datenpunkts abgeholt und kann für weitere Berechnungen verwendet werden. In diesem Fall wandeln wir ihn in eine Zahl um und verwenden die Additionsfunktion, um den Wert hinzuzufügen.
+Der Datenpunkt muss in geschweiften Klammern ```{state}``` angegeben werden, um erkannt zu werden.  
+
+Beispiel: Mit dieser Option können Sie einen Wert berechnen, wenn Sie nur einen prozentualen Datenpunkt haben und diesen von Ihrem Verbrauch abziehen möchten.
+```json
+{
+    "default": {
+        "value": "val => { const percentInWatt=Number(3000*{0_userdata.0.Energiefluss_Test.percentState})/100; return val - percentInWatt; }"
+    }
+}
+```
+<u>Bitte beachten Sie:</u>  
+Der zusätzlich bereitgestellte Datenpunkt wird nur abgeholt, wenn sich der zugehörige Datenpunkt des Elements ändert!
 
 ##### Mit Farben und Rändern
 ```json
